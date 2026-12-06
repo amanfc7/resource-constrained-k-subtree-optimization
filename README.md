@@ -97,7 +97,3 @@ This project provided practical experience in:
 - Exploring graph neighborhoods and search strategies.
 - Experimentally comparing algorithm configurations and performance.
 
-## Notes
-
-The implemented methods are heuristic approaches. Their results are evaluated empirically; they do not guarantee globally optimal solutions.
-
