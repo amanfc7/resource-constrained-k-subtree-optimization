@@ -1,0 +1,9 @@
+instance,instance_size,algorithm,parameters,status,objective,runtime,iterations,evaluated_neighbors,min_slack,slack,gap_percent
+500_n500_k150_m2_s20003,500,deterministic,default,infeasible,15901,0.0143,,,-15,"[-15, -1]",
+500_n500_k150_m2_s20003,500,randomized_seed11,"alpha=0.2,seed=11",feasible,14421,1.6417,100,1030671,3,"[3, 12]",0.0
+500_n500_k150_m2_s20003,500,randomized_seed22,"alpha=0.2,seed=22",feasible,14421,1.7438,100,1038074,3,"[3, 12]",0.0
+500_n500_k150_m2_s20003,500,randomized_seed33,"alpha=0.2,seed=33",feasible,14421,1.6758,100,1039029,3,"[3, 12]",0.0
+500_n500_k150_m2_s20003,500,beam_width10,beam_width=10,no_solution_or_timeout,,4.6458,149,131623,,,
+500_n500_k150_m2_s20003,500,grasp_seed11,"alpha=0.1,max_iterations=10,seed=11",no_solution_or_timeout,,98.3792,1,2585557,,,
+500_n500_k150_m2_s20003,500,grasp_seed22,"alpha=0.1,max_iterations=10,seed=22",no_solution_or_timeout,,98.379,0,2798865,,,
+500_n500_k150_m2_s20003,500,grasp_seed33,"alpha=0.1,max_iterations=10,seed=33",no_solution_or_timeout,,98.3789,1,2657203,,,

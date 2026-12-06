@@ -1,0 +1,14 @@
+instance,instance_size,algorithm,parameters,status,objective,runtime,iterations,evaluated_neighbors,min_slack,slack,gap_percent
+5000_n5000_k1500_m3_s20016,5000,deterministic,default,feasible,94655,1.1222,,,0,"[0, 140, 14]",1.2905
+5000_n5000_k1500_m3_s20016,5000,randomized_seed11,"alpha=0.2,seed=11",no_solution_or_timeout,,49.9077,36,16200088,,,
+5000_n5000_k1500_m3_s20016,5000,randomized_seed22,"alpha=0.2,seed=22",no_solution_or_timeout,,49.9078,36,15806246,,,
+5000_n5000_k1500_m3_s20016,5000,randomized_seed33,"alpha=0.2,seed=33",no_solution_or_timeout,,49.9074,36,15979716,,,
+5000_n5000_k1500_m3_s20016,5000,beam_width10,beam_width=10,no_solution_or_timeout,,49.9371,447,532249,,,
+5000_n5000_k1500_m3_s20016,5000,local_one_edge_exchange_first,"neighborhood=one_edge_exchange,improvement=first",feasible,93449,49.9,58,66468,1,"[1, 70, 12]",0.0
+5000_n5000_k1500_m3_s20016,5000,vnd_final_order,"order=('one_edge_exchange', 'one_node_exchange', 'two_edge_exchange')",feasible,94185,49.9037,4,66995,3,"[3, 119, 55]",0.7876
+5000_n5000_k1500_m3_s20016,5000,grasp_seed11,"alpha=0.1,max_iterations=10,seed=11",no_solution_or_timeout,,13.7638,10,4534763,,,
+5000_n5000_k1500_m3_s20016,5000,grasp_seed22,"alpha=0.1,max_iterations=10,seed=22",no_solution_or_timeout,,13.7315,10,4448847,,,
+5000_n5000_k1500_m3_s20016,5000,grasp_seed33,"alpha=0.1,max_iterations=10,seed=33",no_solution_or_timeout,,13.7857,10,4562316,,,
+5000_n5000_k1500_m3_s20016,5000,sa_final_seed11,"initial_temperature=10.0,cooling_rate=0.95,seed=11",feasible,94655,86.0435,14,88446,0,"[0, 140, 14]",1.2905
+5000_n5000_k1500_m3_s20016,5000,sa_final_seed22,"initial_temperature=10.0,cooling_rate=0.95,seed=22",feasible,94634,86.041,10,27475,7,"[7, 140, 13]",1.2681
+5000_n5000_k1500_m3_s20016,5000,sa_final_seed33,"initial_temperature=10.0,cooling_rate=0.95,seed=33",feasible,94644,86.0354,53,42631,10,"[10, 135, 15]",1.2788

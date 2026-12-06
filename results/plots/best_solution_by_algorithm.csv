@@ -1,0 +1,14 @@
+algorithm,family,instance,instance_size,objective,runtime,parameters
+beam_width10,Beam Search,50_n50_k15_m3_s20011,50,156.0,0.0515,beam_width=10
+deterministic,Deterministic,50_n50_k15_m3_s20011,50,156.0,0.0007,default
+grasp_seed11,GRASP,50_n50_k15_m3_s20011,50,154.0,1.3667,"alpha=0.1,max_iterations=10,seed=11"
+grasp_seed22,GRASP,50_n50_k15_m3_s20011,50,154.0,1.3442,"alpha=0.1,max_iterations=10,seed=22"
+grasp_seed33,GRASP,50_n50_k15_m3_s20011,50,154.0,1.0428,"alpha=0.1,max_iterations=10,seed=33"
+local_one_edge_exchange_first,Local Search,50_n50_k15_m3_s20011,50,156.0,0.0014,"neighborhood=one_edge_exchange,improvement=first"
+randomized_seed11,Randomized,50_n50_k15_m3_s20011,50,156.0,0.0731,"alpha=0.2,seed=11"
+randomized_seed22,Randomized,50_n50_k15_m3_s20011,50,156.0,0.0774,"alpha=0.2,seed=22"
+randomized_seed33,Randomized,50_n50_k15_m3_s20011,50,156.0,0.08,"alpha=0.2,seed=33"
+sa_final_seed11,Simulated Annealing,50_n50_k15_m3_s20011,50,156.0,0.9747,"initial_temperature=10.0,cooling_rate=0.95,seed=11"
+sa_final_seed22,Simulated Annealing,50_n50_k15_m3_s20011,50,154.0,1.3803,"initial_temperature=10.0,cooling_rate=0.95,seed=22"
+sa_final_seed33,Simulated Annealing,50_n50_k15_m3_s20011,50,154.0,1.2558,"initial_temperature=10.0,cooling_rate=0.95,seed=33"
+vnd_final_order,VND,50_n50_k15_m3_s20011,50,154.0,0.0396,"order=('one_edge_exchange', 'one_node_exchange', 'two_edge_exchange')"

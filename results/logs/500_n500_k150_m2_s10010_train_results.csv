@@ -1,0 +1,21 @@
+instance,instance_size,algorithm,parameters,status,objective,runtime,iterations,evaluated_neighbors,min_slack,slack,gap_percent
+500_n500_k150_m2_s10010,500,deterministic,default,infeasible,17022,0.0171,,,-38,"[0, -38]",
+500_n500_k150_m2_s10010,500,randomized_seed11,"alpha=0.2,seed=11",feasible,17515,1.9347,100,1399378,0,"[0, 2]",16.8368
+500_n500_k150_m2_s10010,500,randomized_seed22,"alpha=0.2,seed=22",feasible,17515,1.9607,100,1392581,0,"[0, 2]",16.8368
+500_n500_k150_m2_s10010,500,randomized_seed33,"alpha=0.2,seed=33",feasible,17515,1.9577,100,1414119,0,"[0, 2]",16.8368
+500_n500_k150_m2_s10010,500,beam_width1,beam_width=1,no_solution_or_timeout,,0.5283,149,20543,,,
+500_n500_k150_m2_s10010,500,beam_width5,beam_width=5,feasible,15308,3.6067,149,104209,0,"[4, 0]",2.1146
+500_n500_k150_m2_s10010,500,beam_width10,beam_width=10,no_solution_or_timeout,,7.7966,149,217482,,,
+500_n500_k150_m2_s10010,500,beam_width20,beam_width=20,feasible,14991,17.1925,149,437889,0,"[1, 0]",0.0
+500_n500_k150_m2_s10010,500,grasp_alpha0.1_seed11,"alpha=0.1,seed=11",no_solution_or_timeout,,26.9028,3,741678,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.1_seed22,"alpha=0.1,seed=22",no_solution_or_timeout,,26.9026,0,714859,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.1_seed33,"alpha=0.1,seed=33",no_solution_or_timeout,,26.9027,4,753745,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.2_seed11,"alpha=0.2,seed=11",no_solution_or_timeout,,26.9026,19,933121,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.2_seed22,"alpha=0.2,seed=22",no_solution_or_timeout,,26.9026,4,713084,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.2_seed33,"alpha=0.2,seed=33",no_solution_or_timeout,,26.9026,10,848496,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.4_seed11,"alpha=0.4,seed=11",no_solution_or_timeout,,0.3614,20,246925,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.4_seed22,"alpha=0.4,seed=22",no_solution_or_timeout,,0.3979,20,287729,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.4_seed33,"alpha=0.4,seed=33",no_solution_or_timeout,,0.3778,20,268102,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.7_seed11,"alpha=0.7,seed=11",no_solution_or_timeout,,0.3269,20,209419,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.7_seed22,"alpha=0.7,seed=22",no_solution_or_timeout,,0.3227,20,200624,,,
+500_n500_k150_m2_s10010,500,grasp_alpha0.7_seed33,"alpha=0.7,seed=33",no_solution_or_timeout,,0.3271,20,206936,,,

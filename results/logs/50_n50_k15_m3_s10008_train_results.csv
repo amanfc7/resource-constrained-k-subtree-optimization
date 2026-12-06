@@ -1,0 +1,21 @@
+instance,instance_size,algorithm,parameters,status,objective,runtime,iterations,evaluated_neighbors,min_slack,slack,gap_percent
+50_n50_k15_m3_s10008,50,deterministic,default,infeasible,1577,0.0003,,,-29,"[-2, 190, -29]",
+50_n50_k15_m3_s10008,50,randomized_seed11,"alpha=0.2,seed=11",feasible,909,0.0351,100,20979,5,"[45, 5, 64]",16.9884
+50_n50_k15_m3_s10008,50,randomized_seed22,"alpha=0.2,seed=22",feasible,909,0.0344,100,20784,5,"[45, 5, 64]",16.9884
+50_n50_k15_m3_s10008,50,randomized_seed33,"alpha=0.2,seed=33",feasible,909,0.0349,100,21006,5,"[45, 5, 64]",16.9884
+50_n50_k15_m3_s10008,50,beam_width1,beam_width=1,feasible,1063,0.002,14,497,9,"[9, 19, 22]",36.8082
+50_n50_k15_m3_s10008,50,beam_width5,beam_width=5,feasible,1080,0.0046,14,1168,0,"[15, 0, 6]",38.9961
+50_n50_k15_m3_s10008,50,beam_width10,beam_width=10,feasible,951,0.007,14,1849,0,"[58, 0, 54]",22.3938
+50_n50_k15_m3_s10008,50,beam_width20,beam_width=20,feasible,866,0.0166,14,3365,8,"[54, 8, 72]",11.4543
+50_n50_k15_m3_s10008,50,grasp_alpha0.1_seed11,"alpha=0.1,seed=11",feasible,845,0.7122,20,84096,0,"[50, 0, 54]",8.7516
+50_n50_k15_m3_s10008,50,grasp_alpha0.1_seed22,"alpha=0.1,seed=22",feasible,866,0.7393,20,82294,8,"[54, 8, 72]",11.4543
+50_n50_k15_m3_s10008,50,grasp_alpha0.1_seed33,"alpha=0.1,seed=33",feasible,866,0.7229,20,78851,8,"[54, 8, 72]",11.4543
+50_n50_k15_m3_s10008,50,grasp_alpha0.2_seed11,"alpha=0.2,seed=11",feasible,862,0.6884,20,78017,10,"[47, 127, 10]",10.9395
+50_n50_k15_m3_s10008,50,grasp_alpha0.2_seed22,"alpha=0.2,seed=22",feasible,862,0.7976,20,81259,10,"[47, 127, 10]",10.9395
+50_n50_k15_m3_s10008,50,grasp_alpha0.2_seed33,"alpha=0.2,seed=33",feasible,845,0.5705,20,60361,0,"[50, 0, 54]",8.7516
+50_n50_k15_m3_s10008,50,grasp_alpha0.4_seed11,"alpha=0.4,seed=11",feasible,866,0.4067,20,44077,8,"[54, 8, 72]",11.4543
+50_n50_k15_m3_s10008,50,grasp_alpha0.4_seed22,"alpha=0.4,seed=22",feasible,848,0.4529,20,48413,29,"[46, 114, 29]",9.1377
+50_n50_k15_m3_s10008,50,grasp_alpha0.4_seed33,"alpha=0.4,seed=33",feasible,866,0.3321,20,35475,10,"[57, 10, 70]",11.4543
+50_n50_k15_m3_s10008,50,grasp_alpha0.7_seed11,"alpha=0.7,seed=11",feasible,777,0.2326,20,26086,13,"[27, 59, 13]",0.0
+50_n50_k15_m3_s10008,50,grasp_alpha0.7_seed22,"alpha=0.7,seed=22",feasible,933,0.1837,20,20931,8,"[8, 15, 21]",20.0772
+50_n50_k15_m3_s10008,50,grasp_alpha0.7_seed33,"alpha=0.7,seed=33",feasible,862,0.2139,20,21398,12,"[44, 125, 12]",10.9395

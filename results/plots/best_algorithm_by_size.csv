@@ -1,0 +1,9 @@
+instance_size,best_quality_algorithm,best_average_objective,best_quality_feasibility_percent,best_feasibility_algorithm,highest_feasibility_percent,fastest_algorithm,lowest_average_runtime
+50,grasp_seed33,925.1666666666666,100.0,beam_width10,100.0,deterministic,0.0006166666666666667
+100,grasp_seed22,1511.4,83.33333333333334,beam_width10,100.0,deterministic,0.0012666666666666666
+200,grasp_seed22,3487.75,66.66666666666666,grasp_seed11,100.0,deterministic,0.0035166666666666666
+500,vnd_final_order,5882.75,100.0,local_one_edge_exchange_first,100.0,deterministic,0.014666666666666666
+1000,beam_width10,15689.5,66.66666666666666,local_one_edge_exchange_first,100.0,deterministic,0.06110000000000001
+2000,vnd_final_order,41036.75,100.0,local_one_edge_exchange_first,100.0,deterministic,0.21830000000000002
+5000,local_one_edge_exchange_first,306858.75,100.0,local_one_edge_exchange_first,100.0,deterministic,2.2127
+10000,randomized_seed11,181934.0,33.33333333333333,local_one_edge_exchange_first,100.0,deterministic,6.567116666666667

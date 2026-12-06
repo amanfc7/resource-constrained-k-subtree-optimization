@@ -1,0 +1,9 @@
+instance,instance_size,algorithm,parameters,status,objective,runtime,iterations,evaluated_neighbors,min_slack,slack,gap_percent
+200_n200_k60_m2_s20023,200,deterministic,default,infeasible,2362,0.0035,,,-1,"[1, -1]",
+200_n200_k60_m2_s20023,200,randomized_seed11,"alpha=0.2,seed=11",feasible,2101,0.2731,100,182682,1,"[5, 1]",90.1357
+200_n200_k60_m2_s20023,200,randomized_seed22,"alpha=0.2,seed=22",feasible,2101,0.2744,100,182724,1,"[5, 1]",90.1357
+200_n200_k60_m2_s20023,200,randomized_seed33,"alpha=0.2,seed=33",feasible,2101,0.2789,100,185039,1,"[5, 1]",90.1357
+200_n200_k60_m2_s20023,200,beam_width10,beam_width=10,feasible,1105,0.3791,59,28755,1,"[29, 1]",0.0
+200_n200_k60_m2_s20023,200,grasp_seed11,"alpha=0.1,max_iterations=10,seed=11",feasible,1520,28.2373,10,1330419,1,"[4, 1]",37.5566
+200_n200_k60_m2_s20023,200,grasp_seed22,"alpha=0.1,max_iterations=10,seed=22",feasible,1504,33.4876,10,1719566,2,"[22, 2]",36.1086
+200_n200_k60_m2_s20023,200,grasp_seed33,"alpha=0.1,max_iterations=10,seed=33",feasible,1468,39.9406,10,1951495,0,"[0, 0]",32.8507
