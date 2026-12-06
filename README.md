@@ -49,7 +49,6 @@ The algorithms were evaluated on a collection of training and test instances cov
 |---|---:|
 | Parameter tuning | 48 |
 | Final testing | 48 |
-| **Total** | **96** |
 
 The final test experiments recorded 539 algorithm-run results, of which 371 produced feasible solutions.
 
